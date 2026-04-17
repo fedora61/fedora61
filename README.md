@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there, i'm Fedora61. 👋
+**And I love breaking games/files.**
 
-<!--
-**fedora61/fedora61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# What am i doing:
 
-Here are some ideas to get you started:
+**1. code ofc.💻**
+**2. still code.💻**
+**3. code😭**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**4. SLEEP!!!🥳🥳🥳**
+
+# my current projects:
+
+*nuthin...*
+
+
+
+# Bye! 👋
