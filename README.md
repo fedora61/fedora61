@@ -12,6 +12,7 @@
 # my current projects:
 
 *nuthin...*
+**however! await an os :D**
 
 
 
